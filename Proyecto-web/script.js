@@ -14,3 +14,10 @@ for (let i = 0; i < acc.length; i++) {
         }
     });
 }
+/* DOM */
+let boton = document.getElementById("ocultarGaleria");
+let galeria = document.querySelector(".galeriaa");
+
+boton.addEventListener("click", function() {
+    galeria.classList.toggle("oculta");
+});
