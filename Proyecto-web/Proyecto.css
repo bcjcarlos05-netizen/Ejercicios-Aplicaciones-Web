@@ -1,4 +1,4 @@
-
+/*Reiniciar estilos*/
 * {
     margin: 0;
     box-sizing: border-box;
@@ -8,7 +8,6 @@ html {
     font-size: 62.5%;
     /* 1rem = 10px */
     scroll-behavior: smooth;
-    /* el menú One Page se desliza suave */
 }
 
 /*Fuente y cursores*/
@@ -59,7 +58,7 @@ header {
 }
 
 
-/*Estructura general de la página*/
+/*Estructura de la página*/
 section {
     padding: 8rem 2rem;
 }
@@ -173,7 +172,7 @@ h1 {
     column-gap: 3rem;
 }
 
-/* Lista desordenada (servicios) y lista ordenada (top ventas) una al lado de la otra */
+/*Lista desordenada y lista ordenada, audio*/
 .listas {
     display: flex;
     flex-wrap: wrap;
@@ -209,6 +208,9 @@ h1 {
     width: 100%;
 }
 
+*::selection{
+    background: #00e5ff;
+}
 p::first-letter {
     font-size: 150%;
     color: #00e5ff;
@@ -220,23 +222,6 @@ li:first-child {
 
 tr:nth-child(even) td {
     background: #222;
-}
-
-/*Catálogo*/
-.tarjetas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-    margin: 2rem 0;
-}
-
-figure {
-    width: 28rem;
-}
-
-figcaption {
-    padding: 1rem 0;
-    text-align: center;
 }
 
 /*Galería CSS*/
@@ -349,7 +334,7 @@ input:focus,
 textarea:focus {
     background: #fff799;
 }
-
+/*Mapa*/
 .mapa {
     
     width: 50%;
@@ -358,7 +343,6 @@ textarea:focus {
     border-radius: 5rem;
 }
 
-/* section que envuelve el mapa: sin el relleno de las Secciones principales */
 .seccion-mapa {
     padding: 0;
     display: flex;
@@ -392,7 +376,6 @@ textarea:focus {
     border-radius: 1rem 1rem 0 0;
 }
 
-/* Panel: oculto por defecto */
 .panel {
     display: none;
     overflow: hidden;
@@ -407,7 +390,7 @@ textarea:focus {
     padding-top: 1.5rem;
 }
 
-/*FOOTER */
+/*FOOTER*/
 footer {
     background-image:
         linear-gradient(rgba(0, 0, 0, .65), rgba(0, 0, 0, .75)),
