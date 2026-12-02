@@ -13,21 +13,21 @@ html {
 /*Fuente y cursores*/
 
 .redaction-50-regular {
-  font-family: "Redaction 50", serif;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Redaction 50", serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 .redaction-50-bold {
-  font-family: "Redaction 50", serif;
-  font-weight: 700;
-  font-style: normal;
+    font-family: "Redaction 50", serif;
+    font-weight: 700;
+    font-style: normal;
 }
 
 .redaction-50-regular-italic {
-  font-family: "Redaction 50", serif;
-  font-weight: 400;
-  font-style: italic;
+    font-family: "Redaction 50", serif;
+    font-weight: 400;
+    font-style: italic;
 }
 
 body {
@@ -39,7 +39,7 @@ body {
     color: white;
     /* cursor 1 */
     cursor: url("./Cursores/icons8-puntero-3d-48.png"), auto;
-    
+
 }
 
 /* cursor 2 */
@@ -208,9 +208,10 @@ h1 {
     width: 100%;
 }
 
-*::selection{
+*::selection {
     background: #00e5ff;
 }
+
 p::first-letter {
     font-size: 150%;
     color: #00e5ff;
@@ -334,9 +335,10 @@ input:focus,
 textarea:focus {
     background: #fff799;
 }
+
 /*Mapa*/
 .mapa {
-    
+
     width: 50%;
     height: 35rem;
     border: 0;
@@ -394,7 +396,8 @@ textarea:focus {
 footer {
     background-image:
         linear-gradient(rgba(0, 0, 0, .65), rgba(0, 0, 0, .75)),
-        url("./Fotos/fotofooter.jpg"); /*Aquí he puesto la imagen que se me requeria de fondo, pero solo en el footer */
+        url("./Fotos/fotofooter.jpg");
+    /*Aquí he puesto la imagen que se me requeria de fondo, pero solo en el footer */
 
     background-size: cover;
     background-position: center;
@@ -406,6 +409,7 @@ footer {
     position: relative;
     color: white;
 }
+
 footer .logo {
     margin: 0 auto 1rem;
 }
@@ -448,6 +452,7 @@ section {
     background: #00e5ff;
     border-color: #00e5ff;
 }
+
 /*media*/
 @media (max-width: 992px) {
     .cabecera {

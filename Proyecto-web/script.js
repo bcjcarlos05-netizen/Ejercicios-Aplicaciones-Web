@@ -18,6 +18,6 @@ for (let i = 0; i < acc.length; i++) {
 let boton = document.getElementById("ocultarGaleria");
 let galeria = document.querySelector(".galeriaa");
 
-boton.addEventListener("click", function() {
+boton.addEventListener("click", function () {
     galeria.classList.toggle("oculta");
 });
