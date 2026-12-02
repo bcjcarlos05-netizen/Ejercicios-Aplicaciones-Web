@@ -36,7 +36,7 @@ header {
 }
 
 /* cursor 3 */
-.video {
+.videos {
     cursor: url("./Cursores/puntero.png");
 }
 
@@ -119,7 +119,7 @@ iframe {
     position: fixed;
     top: 0;
     left: 0;
-    width: 20rem;
+    width: 15rem;
     height: 100%;
     display: flex;
     flex-direction: column;
