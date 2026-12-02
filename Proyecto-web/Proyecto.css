@@ -445,7 +445,7 @@ section {
     background: #00e5ff;
     border-color: #00e5ff;
 }
-
+/*media*/
 @media (max-width: 992px) {
     .cabecera {
         flex-direction: column;
