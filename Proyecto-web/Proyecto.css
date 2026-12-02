@@ -147,7 +147,7 @@ iframe {
 
 
 
-/* ===== HERO: vídeo de fondo, sombras, degradados ===== */
+/*vídeo de fondo, sombras, degradados*/
 #fondo {
     position: relative;
     height: 100vh;
@@ -184,7 +184,7 @@ h1 {
     text-decoration: none;
 }
 
-/* ===== COLUMNAS Y PSEUDOCLASES ===== */
+/* Columnas y pseudoclases*/
 .columnas {
     column-count: 3;
     column-gap: 3rem;
@@ -207,7 +207,7 @@ tr:nth-child(even) td {
     background: #222;
 }
 
-/* ===== CATÁLOGO ===== */
+/*Catálogo*/
 .tarjetas {
     display: flex;
     flex-wrap: wrap;
@@ -224,7 +224,7 @@ figcaption {
     text-align: center;
 }
 
-/* ===== GALERÍA CSS GRID 4x4 + TRANSICIÓN ===== */
+/*Galería CSS*/
 .galeriaa {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -243,7 +243,7 @@ figcaption {
 
 }
 
-/* ===== VÍDEOS ===== */
+/*Vídeos*/
 .videos {
     display: flex;
     justify-content: center;
@@ -252,18 +252,18 @@ figcaption {
 }
 
 .videos iframe {
-    width: 41rem;
+    width: 39rem;
     height: 22rem;
     border: 0;
 }
 
 .videos video {
-    width: 44rem;
+    width: 41rem;
     height: 22rem;
     border: 0;
 }
 
-/* ===== TABLA ===== */
+/*Tabla*/
 table {
     border-collapse: collapse;
     width: 70%;
@@ -288,7 +288,7 @@ th {
     background: #6c2bd9;
 }
 
-/* ===== FORMULARIO ===== */
+/*Formulario*/
 fieldset {
     border: none;
     padding: 2rem;
@@ -341,7 +341,7 @@ textarea:focus {
     border: 0;
 }
 
-/* section que envuelve el mapa: sin el relleno de las Ssecciones principales */
+/* section que envuelve el mapa: sin el relleno de las Secciones principales */
 .seccion-mapa {
     padding: 0;
 }
