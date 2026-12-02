@@ -29,17 +29,15 @@ body {
 /* cursor 2 */
 a,
 .boton,
-.accordion,
 nav,
 header {
     cursor: url("./Cursores/icons8-cursor-de-mano-64.png"), pointer;
 }
 
 /* cursor 3 */
-.videos {
-    cursor: url("./Cursores/puntero.png");
+.accordion {
+    cursor: url("./Cursores/cursor2.png"), pointer;
 }
-
 
 
 /* ESTRUCTURA GENERAL */
