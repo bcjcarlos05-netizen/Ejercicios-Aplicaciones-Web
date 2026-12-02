@@ -1,4 +1,4 @@
-/* ===== RESET Y BASE ===== */
+
 * {
     margin: 0;
     box-sizing: border-box;
@@ -11,7 +11,7 @@ html {
     /* el menú One Page se desliza suave */
 }
 
-/* FUENTE Y CURSORES */
+/*Fuente y cursores*/
 
 
 body {
@@ -40,7 +40,7 @@ header {
 }
 
 
-/* ESTRUCTURA GENERAL */
+/*Estructura general de la página*/
 section {
     padding: 8rem 2rem;
 }
@@ -80,7 +80,7 @@ iframe {
     height: 5rem;
 }
 
-/* ===== CABECERA Y MENÚ HORIZONTAL ===== */
+/*Cabecera y menús*/
 .cabecera {
     top: 0;
     display: flex;
