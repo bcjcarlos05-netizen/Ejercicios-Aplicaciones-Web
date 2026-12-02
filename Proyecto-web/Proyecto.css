@@ -13,6 +13,23 @@ html {
 
 /*Fuente y cursores*/
 
+.redaction-50-regular {
+  font-family: "Redaction 50", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.redaction-50-bold {
+  font-family: "Redaction 50", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.redaction-50-regular-italic {
+  font-family: "Redaction 50", serif;
+  font-weight: 400;
+  font-style: italic;
+}
 
 body {
     font-family: Arial, sans-serif;
@@ -54,6 +71,7 @@ section {
 
 h1 {
     font-size: 5.2rem;
+    font-family: "Redaction 50", serif;
 }
 
 h2 {
@@ -159,14 +177,13 @@ h1 {
 .listas {
     display: flex;
     flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 4rem;
+    justify-content: space-around;
+    gap: 10rem;
     margin-top: 8rem;
 }
 
 .listas .servicios,
 .listas .top-ventas {
-    flex: 1;
     min-width: 28rem;
 }
 
@@ -334,14 +351,19 @@ textarea:focus {
 }
 
 .mapa {
-    width: 100%;
+    
+    width: 50%;
     height: 35rem;
     border: 0;
+    border-radius: 5rem;
 }
 
 /* section que envuelve el mapa: sin el relleno de las Secciones principales */
 .seccion-mapa {
     padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* W3 Schools*/
