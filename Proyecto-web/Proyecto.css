@@ -188,8 +188,41 @@ h1 {
     column-gap: 3rem;
 }
 
+/* Lista desordenada (servicios) y lista ordenada (top ventas) una al lado de la otra */
+.listas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 4rem;
+    margin-top: 8rem;
+}
+
+.listas .servicios,
+.listas .top-ventas {
+    flex: 1;
+    min-width: 28rem;
+}
+
 .servicios {
     font-size: 2rem;
+}
+
+.top-ventas {
+    font-size: 2rem;
+}
+
+.audio-nosotros {
+    max-width: 98rem;
+    margin: 6rem auto 0;
+}
+
+.audio-nosotros p {
+    font-size: 2rem;
+}
+
+.audio-nosotros audio {
+    display: block;
+    width: 100%;
 }
 
 p::first-letter {
