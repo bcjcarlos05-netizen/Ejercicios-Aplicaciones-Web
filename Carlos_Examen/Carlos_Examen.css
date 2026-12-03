@@ -1,0 +1,435 @@
+@font-face {
+  font-family: "DejaVu";
+  src: url("./fuentes/DejaVuSansCondensed-Bold.ttf") format("ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    /* 1rem = 10px */
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #c3c9ca;
+}
+
+.cabecera {
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background: #082365;
+}
+
+.Titulo {
+    display: flex;
+    gap: 1.3rem;
+    text-decoration: none;
+    color: white;
+    margin-left: 2rem;
+}
+
+#menu a {
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: .4rem .4rem 0 0;
+    transition: background .4s;
+    font-size: 2rem;
+    margin-right: 2rem;
+}
+
+#menu a:hover {
+    background: #1ac89a;
+    color: #000;
+}
+
+
+.fondo-imagen {
+    background-image: url('./img/imagen-01.jpg');
+    background-size: cover;
+    background-position: center;
+
+    height: 35rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10%;
+}
+
+.texto {
+
+    text-shadow: .3rem .3rem .8rem #000000;
+    margin-bottom: 3rem;
+    color: #ffffff;
+
+}
+
+h1 {
+    font-size: 6rem;
+    margin: 0 0 10px 0;
+    line-height: 1;
+    font-family: "DejaVu";
+}
+
+h2 {
+    font-size: 5rem;
+    margin-top: 5rem;
+}
+
+h4 {
+    font-size: 2rem;
+}
+
+h4::first-letter {
+    font-size: 150%;
+    color: #354b4e;
+}
+
+p {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.contenedor {
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+.Galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4rem;
+
+}
+
+.Galeria img {
+    transition: transform .5s, box-shadow .5s;
+    border-radius: 2rem;
+    width: 40rem;
+}
+
+.Galeria img:hover {
+    transform: scale(1.03);
+
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border-radius: 3rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 25rem;
+    object-fit: cover;
+    display: block;
+}
+
+
+.tarjeta figcaption {
+    background-color: #ffffff;
+    color: #1f2937;
+    padding: 14px 16px;
+    border-radius: 3rem;
+}
+
+table {
+    border-collapse: collapse;
+    margin: auto;
+    width: 70%;
+    margin-top: 30px;
+    caption-side: bottom;
+}
+
+caption {
+    margin: 10px;
+    font-style: italic;
+}
+
+th {
+    background-color: rgb(101, 90, 222);
+    color: white;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+    background-color: aliceblue;
+}
+
+caption {
+    text-align: left;
+}
+
+/* Título de la sección */
+#explora h2 {
+    font-family: Georgia, serif;
+    font-size: 2.2rem;
+    color: #111827;
+    margin-bottom: 20px;
+}
+
+.video1 {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+.video1 video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+
+.texto67 {
+    position: absolute;
+    bottom: 4rem;
+    margin-left: 4rem;
+    color: #ffffff;
+
+    h3 {
+        font-size: 3rem;
+        margin: 0 0 8px 0;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+    }
+
+    p {
+        font-size: 1.5rem;
+        margin: 0;
+        color: #e5e7eb;
+        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+        margin-bottom: 2rem;
+    }
+}
+
+.listas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10rem;
+    margin-top: 8rem;
+}
+
+.listas .que-observaras,
+.listas .como-asistir {
+    min-width: 28rem;
+}
+
+.que-observaras {
+    font-size: 2rem;
+}
+
+.como-asistir {
+    font-size: 2rem;
+}
+fieldset {
+    border: none;
+    padding: 2rem;
+    background: #ffffff;
+    margin-bottom: 3rem;
+    border-radius: 1rem;
+}
+
+legend {
+    font-size: 2rem;
+    border-radius: 1rem;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 1.5rem;
+    border-radius: 1rem;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 1rem;
+    border: .1rem solid black;
+    border-radius: 1rem;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    margin-top: 2rem;
+    padding: 1rem 2.5rem;
+    border-radius: 1rem;
+}
+
+.boton-formulario:hover {
+    border-color: #000000;
+    background-color: #00e5ff;
+
+}
+
+input:focus,
+textarea:focus {
+    background: #fff799;
+}
+
+
+
+.footer {
+    background-color: #0c1424;
+    padding: 24px 20px;
+    margin-top: 48px;
+}
+
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer p {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 2.9rem;
+}
+
+.footer a {
+    color: #7dd3fc;
+    text-decoration: underline;
+    font-size: 2.9rem;
+    transition: color 0.2s;
+}
+
+.footer a:hover {
+    color: #bae6fd;
+}
+
+
+
+
+
+@media (max-width: 992px) {
+    .contenedor {
+        padding: 0 2.5rem; 
+    }
+
+    
+    .Galeria {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.5rem;
+    }
+
+    .Galeria img {
+        width: 100%; 
+    }
+
+    
+    table {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+   
+    .cabecera {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+
+    .Titulo {
+        margin-left: 0;
+    }
+
+    #menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    #menu a {
+        margin-right: 0;
+        padding: 0.8rem 1.2rem;
+        font-size: 1.7rem;
+        border-radius: 0.4rem;
+    }
+    .fondo-imagen {
+        height: 28rem;
+        justify-content: center;
+        text-align: center;
+        padding-right: 0;
+        padding: 0 2rem;
+    }
+
+    h1 {
+        font-size: 4.2rem;
+    }
+
+    h2 {
+        font-size: 3.4rem;
+        margin-top: 3.5rem;
+    }
+
+    .Galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .video1 {
+        height: 26rem;
+    }
+
+    .texto67 {
+        bottom: 2rem;
+        margin-left: 2rem;
+        margin-right: 2rem;
+    }
+
+    .texto67 h3 {
+        font-size: 2.2rem;
+    }
+
+    .Solicitud {
+        padding: 2rem;
+    }
+
+    .formulario-grid {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+    }
+
+    .Solicitud .grupo-opciones {
+        flex-wrap: wrap;
+    }
+
+
+    .footer-contenido {
+        flex-direction: column;
+        gap: 1.2rem;
+        text-align: center;
+    }
+
+    .footer p,
+    .footer a {
+        font-size: 1.8rem;
+    }
+}

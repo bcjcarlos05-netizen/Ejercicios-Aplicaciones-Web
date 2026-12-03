@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Carlos_Examen.css">
+    <link rel="icon" href="./img/favicon.png">
+    <title>Carlos_Examen</title>
+</head>
+
+<body>
+    <header id="inicio" class="cabecera">
+        <a class="Titulo">
+            <p><b>Laboratorio Nocturno</b></p>
+        </a>
+        <nav id="menu">
+            <a href="#sesiones">Sesiones</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#explora">Explora</a>
+            <a href="#solicitud">Solicitud</a>
+        </nav>
+    </header>
+    <main>
+        <div class="fondo-imagen">
+            <div class="texto">
+                <h1>Laboratorio<br>nocturno</h1>
+                <p>Una noche para mirar al cielo</p>
+            </div>
+        </div>
+
+        <section id="sesiones">
+            <div class="contenedor">
+                <h2>Sesiones</h2>
+                <div class="Sesiones">
+                    <h4>Consulta las opciones y elige una actividad antes de completar el formulario</h4>
+                    <table>
+                        <caption>Sesiones de la jornada</caption>
+                        <tr>
+                            <th>Sesión</th>
+                            <th>Hora</th>
+                            <th>Duración</th>
+                            <th>Zona</th>
+                            <th>Plazas</th>
+                        </tr>
+                        <tr class="tr1">
+                            <td>Luna</td>
+                            <td>19:00</td>
+                            <td>2h</td>
+                            <td>Patio</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>Saturno</td>
+                            <td>20:00</td>
+                            <td>3h</td>
+                            <td>Cúpula</td>
+                            <td>8</td>
+                        </tr>
+                        <tr class="tr1">
+                            <td>Galaxia</td>
+                            <td>22:00</td>
+                            <td>4h</td>
+                            <td>Cúpula</td>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <td>Se recomienda llegar 10 minutos antes</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+
+                        </tr>
+                        <tr>
+                        </tr>
+                    </table>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <div class="contenedor">
+                <h2>Galeria</h2>
+                <div class="Galeria">
+
+                    <figure class="tarjeta">
+                        <img src="./img/imagen-01.jpg" alt="Luna">
+                        <figcaption>Luna</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta">
+                        <img src="./img/imagen-02.jpg" alt="">
+                        <figcaption>Saturno</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta">
+                        <img src="./img/imagen-03.jpg" alt="">
+                        <figcaption>Marte</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta">
+                        <img src="./img/imagen-04.jpg" alt="">
+                        <figcaption>Cometa</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta">
+                        <img src="./img/imagen-05.jpg" alt="">
+                        <figcaption>Nebulosa</figcaption>
+                    </figure>
+
+                    <figure class="tarjeta">
+                        <img src="./img/imagen-06.jpg" alt="">
+                        <figcaption>Cúmulo</figcaption>
+                    </figure>
+
+                    <p></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="explora">
+            <div class="contenedor">
+                <h2>Explora</h2>
+
+                <div class="video1">
+                    <video autoplay loop preload="metadata">
+                        <source src="./video/fondo.mp4" type="video/mp4">
+                    </video>
+
+
+                    <div class="texto67">
+                        <h3>Un viaje entre galaxias</h3>
+                        <p>Recorre el cielo antes de la sesión de observación.</p>
+                    </div>
+                    <div class="listas">
+                        <ul class="que-observaras">
+                            <li><b>Que observaras</b>
+                                <ul>
+                                    <li>Venta de juegos físicos</li>
+                                    <li>Claves digitales</li>
+                                    <li>Venta de consolas</li>
+                                    <li>Manteninmiento de PC's</li>
+                                    <li>Compra de juegos de segunda mano</li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <ol class="como-asistir">
+                            <li><b>Como asistir</b>
+                                <ul>
+                                    <li>PC</li>
+                                    <li>PlayStation</li>
+                                    <li>Steam</li>
+                                    <li>Nintendo</li>
+                                    <li>XBOX</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                <section id="solicitud">
+                    <div class="contenedor">
+                        <h2>Solicitud</h2>
+                        <div class="Solicitud">
+                             <form action="#" method="post">
+                <fieldset>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+                    <label for="msg">Correo</label>
+                    <textarea id="msg" name="msg" rows="5" placeholder="Escribe tu correo"></textarea>
+                    <label for="msg">Mensaje</label>
+                    <textarea id="msg" name="msg" rows="5" placeholder="Escribe tu mensaje"></textarea>
+                    <input type="submit" value="Enviar" class="boton-formulario">
+                    <input type="reset" value="Borrar" class="boton-formulario">
+                </fieldset>
+            </form>
+        </div>
+    </section>
+
+
+            </div>
+            </div>
+        </section>
+    </main>
+  <footer class="footer">
+    <div class="contenedor footer-contenido">
+        <p>Laboratorio nocturno</p>
+        <a href="#">Volver arriba</a>
+    </div>
+</footer>
+
+
+</body>
+
+</html>
